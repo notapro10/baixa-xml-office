@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>BAIXA XML OFFICE</title>
+<meta name="description" content="Programa de escritório de contabilidade que compara as vendas do Mercado Livre com as notas fiscais emitidas. Somente leitura.">
+<link rel="icon" href="icone.png">
+<style>
+*{box-sizing:border-box;margin:0}
+body{font:17px/1.6 "Segoe UI",system-ui,sans-serif;color:#16233c;background:#fff}
+main{max-width:1120px;margin:0 auto;padding:48px 24px 40px}
+header{display:flex;align-items:center;gap:16px;margin-bottom:20px}
+h1{font-size:38px;line-height:1.15}h2{font-size:27px;line-height:1.25;margin:60px 0 8px}
+.l{font-size:21px;line-height:1.45;max-width:780px}.s{color:#4d5d7a;max-width:780px}
+.tres{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:28px;margin-top:30px}
+.tres div{border-top:4px solid #2f6fed;padding-top:10px}.tres b{display:block;font-size:19px}
+.f{background:#eef3fc;border-radius:8px;padding:14px 18px;margin-top:30px}
+img.t{display:block;width:100%;height:auto;border-radius:10px;border:1px solid #c9d3e4;margin-top:22px}
+img.d{max-width:760px}
+ul{padding-left:20px;margin-top:18px}li{margin-bottom:8px}
+.r{overflow-x:auto}table{border-collapse:collapse;width:100%;margin-top:18px;min-width:560px}
+th,td{text-align:left;padding:10px;border-bottom:1px solid #d5ddea;vertical-align:top}th{color:#4d5d7a;font-weight:600}
+footer{margin-top:60px;padding-top:16px;border-top:1px solid #d5ddea;color:#5b6a86;font-size:14px}
+</style>
+</head>
+<body><main>
+<header><img src="icone.png" width="64" height="64" alt=""><h1>BAIXA XML OFFICE</h1></header>
+<p class="l">Programa de computador usado por um escritório de contabilidade para conferir as vendas do Mercado Livre com as notas fiscais emitidas.</p>
+<div class="tres">
+<div><b>1. Lê</b>Vendas, taxas, repasses e o dia em que o dinheiro foi liberado, na conta que o dono autorizou.</div>
+<div><b>2. Compara</b>Cada venda com a nota fiscal da empresa, pelo número do pedido e pelo valor exato.</div>
+<div><b>3. Mostra</b>Um relatório por nota: se o dinheiro entrou, em que dia e quanto foi a taxa.</div>
+</div>
+<p class="f"><b>Só consulta.</b> O programa não altera anúncios, vendas nem dinheiro. É de uso do escritório e dos seus clientes, sem venda e sem cobrança.</p>
+
+<h2>A empresa autoriza no próprio Mercado Livre</h2>
+<p class="s">O programa gera um link. O dono da conta entra no site do Mercado Livre, vê as permissões e autoriza. O programa nunca pede nem recebe a senha dele.</p>
+<img class="t" src="p_ligar.png" width="1236" height="194" alt="Tela do programa com o botão Ligar esta empresa">
+<ul><li><b>Confere a empresa:</b> compara o CNPJ da conta autorizada com o da empresa cadastrada.</li><li><b>Pode desligar:</b> pelo botão "Desligar conta" do programa, ou pelo dono, no Mercado Livre.</li></ul>
+
+<h2>Relatório por nota fiscal</h2>
+<p class="s">Cada nota mostra se o dinheiro entrou, o dia, a taxa cobrada, o valor líquido e o número do pedido que ligou a nota à venda. O mês inteiro sai em Excel para a contabilidade.</p>
+<img class="t" src="p_notas2.png" width="1236" height="986" alt="Relatório com nota, cliente, valor, se entrou, dia, taxa e líquido">
+
+<h2>O que não fecha vira dúvida</h2>
+<p class="s">Se o valor da venda é diferente do valor da nota, o programa não decide: mostra a diferença, e a pessoa escolhe a nota certa.</p>
+<img class="t" src="p_entradas.png" width="1226" height="610" alt="Lista de pagamentos com uma venda em dúvida">
+<img class="t d" src="p_escolher.png" width="761" height="395" alt="Janela para escolher a nota da venda">
+
+<h2>Permissões e proteção dos dados</h2>
+<p class="s">O programa usa duas permissões, as duas somente de leitura.</p>
+<div class="r"><table><tr><th>Permissão</th><th>Acesso</th><th>Para quê</th></tr>
+<tr><td><b>Vendas e envios</b></td><td>Somente leitura</td><td>Ler o pedido, o valor e o comprador, para achar a nota fiscal da venda.</td></tr>
+<tr><td><b>Faturamento</b></td><td>Somente leitura</td><td>Ler as taxas, o valor líquido e o dia da liberação.</td></tr></table></div>
+<ul><li>Se a autorização vier com permissão de escrita em vendas ou dinheiro, o programa recusa a ligação.</li>
+<li>Os acessos e os dados das vendas ficam cifrados no computador do escritório e só abrem com senha.</li>
+<li>A tela tranca sozinha depois de 15 minutos sem uso.</li>
+<li>Os dados servem só para a contabilidade da própria empresa que autorizou.</li></ul>
+<footer>Telas reais do programa, com dados inventados para demonstração. Este programa não é do Mercado Livre nem tem vínculo com ele.</footer>
+</main></body></html>
